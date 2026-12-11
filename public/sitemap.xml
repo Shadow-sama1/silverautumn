@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://sact.example.edu/</loc></url>
+  <url><loc>https://sact.example.edu/about</loc></url>
+  <url><loc>https://sact.example.edu/admissions</loc></url>
+  <url><loc>https://sact.example.edu/faculties</loc></url>
+  <url><loc>https://sact.example.edu/research</loc></url>
+  <url><loc>https://sact.example.edu/campus-life</loc></url>
+  <url><loc>https://sact.example.edu/alumni</loc></url>
+</urlset>
